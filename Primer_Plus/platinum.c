@@ -1,0 +1,15 @@
+/* p68 플레티넘 가치로 계산한 몸무게 */
+#include <stdio.h>
+int main(void){
+    float weight;
+    float value;
+
+    printf("당신의 몸무게를 플래티넘 가치로 계산하면 얼마나 나갈까요?\n");
+    printf("몸무게를 파운드 단위로 입력하시오\n");
+
+    scanf("%f", &weight);
+    // 플래티넘 가격이 온스당 $1700 이라고 가정
+    value = 1700.0 * weight * 14.5833;
+    printf("플래티넘 단위로 환산하면 $%.2f입니다.\n", value);
+    return 0;
+}  
